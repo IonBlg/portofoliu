@@ -1,0 +1,11 @@
+// Portofoliul pe Cloudflare Workers: doar fișiere statice (pagina și pozele din public/).
+// Publicare: npx wrangler deploy  → https://portofoliu.ionblg.workers.dev
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "portofoliu",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}
